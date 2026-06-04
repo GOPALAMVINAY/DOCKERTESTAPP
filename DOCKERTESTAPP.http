@@ -1,0 +1,6 @@
+@DOCKERTESTAPP_HostAddress = http://localhost:5192
+
+GET {{DOCKERTESTAPP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
